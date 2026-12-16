@@ -1,0 +1,19 @@
+{
+  "name": "game-theme-config",
+  "version": "1.0.0",
+  "description": "Theme configuration tool for game website",
+  "main": "node1.js",
+  "scripts": {
+    "node1": "node node_templete.js",
+    "node2": "node node_compress.js",
+    "batch": "node node_batch.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "canvas": "^2.11.2",
+    "xlsx": "^0.18.5"
+  }
+}
