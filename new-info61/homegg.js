@@ -177,32 +177,17 @@ const loadBannerAd = (slotName, size, divId) => {
 };
 
 const loadAnchorAd = (slotName) => {
-  if (!slotName) return null;
+  if (!slotName) return;
   try {
-    const outOfPageFormat =
-      window.googletag &&
-      window.googletag.enums &&
-      window.googletag.enums.OutOfPageFormat;
-    const topAnchorFormat = outOfPageFormat && outOfPageFormat.TOP_ANCHOR;
-
-    if (!topAnchorFormat) {
-      console.warn("⚠️ TOP_ANCHOR format unavailable, skipping top anchor ad");
-      return null;
-    }
-
-    const anchorSlot = window.googletag.defineOutOfPageSlot(
+    const anchorSlot = googletag.defineOutOfPageSlot(
       slotName,
-      topAnchorFormat
+      googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR
     );
-
     if (anchorSlot) {
-      anchorSlot.setTargeting("test", "anchor").addService(window.googletag.pubads());
-      return anchorSlot;
+      anchorSlot.setTargeting("test", "anchor").addService(googletag.pubads());
     }
-    return null;
   } catch (error) {
     console.error("Error loading anchor ad:", error);
-    return null;
   }
 };
 
@@ -232,24 +217,13 @@ const initializeAllAds = () => {
   bannerAdList.forEach((ad) => loadBannerAd(ad.slot, ad.size, ad.divId));
 
   
-  const anchorSlots = anchorAdList
-    .slice(0, 1)
-    .map((ad) => loadAnchorAd(ad.slot))
-    .filter(Boolean);
+  anchorAdList.forEach((ad) => loadAnchorAd(ad.slot));
 
   
   interstitialAdList.forEach((ad) => loadInterstitialAd(ad.slot));
 
   window.googletag.pubads().enableSingleRequest();
   window.googletag.enableServices();
-
-  anchorSlots.forEach((slot) => {
-    try {
-      window.googletag.display(slot);
-    } catch (error) {
-      console.error("Error displaying anchor ad:", error);
-    }
-  });
 
   
   bannerAdList.forEach((ad) => {
