@@ -6,8 +6,8 @@
    ========================================================================== */
 
 :root {
-  --color1: pink; /* 模板工具会替换此变量：主色，仅作点缀，不承担正文对比度 */
-  --color2: #NaNNaNNaN; /* 模板工具会替换此变量：互补色，仅用于条纹 / 小块 */
+  --color1: #145f39; /* 模板工具会替换此变量：主色，仅作点缀，不承担正文对比度 */
+  --color2: #eba0c6; /* 模板工具会替换此变量：互补色，仅用于条纹 / 小块 */
   --paper: #F0FDF4;
   --paper-2: #fbf9f2;
   --ink: #16130f;
@@ -322,7 +322,6 @@ body:has(.category-bar) main {
   font-size: 27px;
   font-weight: 900;
   letter-spacing: -0.055em;
-  text-transform: uppercase;
 }
 
 .sidebar-toggle {
@@ -2241,7 +2240,6 @@ body:has(.category-bar) main {
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
-  text-transform: uppercase;
   border-top: 2px solid var(--ink);
 }
 

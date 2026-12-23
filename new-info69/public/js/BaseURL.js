@@ -1,7 +1,7 @@
 
 const baseConfig = {
-  baseUrl: "https://api.luminant.cloud/api/compatible",
-  categoryUrl: "https://api.luminant.cloud/api/compatible/finance_info/dynamic-db.json?num=40&thirdCategoryIds=6044,6045,415,417,2214,2217,2218,2221",
+  baseUrl: "https://api.doldrums.cloud/api/compatible",
+  categoryUrl: "https://api.doldrums.cloud/api/compatible/finance_info/dynamic-db.json?num=40&thirdCategoryIds=6044,6045,415,417,2214,2217,2218,2221",
   dataUrl: "./dynamic-data.json"
 };
 

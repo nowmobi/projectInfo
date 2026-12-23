@@ -178,7 +178,7 @@ function executeCommand(command, description) {
 // 提取一级域名（去掉二级域名前缀）
 // 例如：read.xenolith.fun → xenolith.fun    xenolith.fun → xenolith.fun
 function extractRootDomain(domain) {
-    const cleanDomain = domain.replace(/^https?:\/\//, '').split('/')[0].toLowerCase();
+    const cleanDomain = domain.replace(/^https?:\/\//, '').split('/')[0];
     const parts = cleanDomain.split('.');
     if (parts.length >= 3) {
         return parts.slice(-2).join('.');
