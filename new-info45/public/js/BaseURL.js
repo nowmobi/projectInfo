@@ -1,7 +1,7 @@
 
 const baseConfig = {
-  baseUrl: "https://api.amortization.site/api/compatible",
-  categoryUrl: "https://api.amortization.site/api/compatible/finance_info/dynamic-db.json?num=40&thirdCategoryIds=2234,2235,2236,2237&created_at=2026-9-21",
+  baseUrl: "https://api.krakenbane.com/api/compatible",
+  categoryUrl: "https://api.krakenbane.com/api/compatible/finance_info/dynamic-db.json?num=40&thirdCategoryIds=2234,2235,2236,2237&created_at=2026-9-21",
   dataUrl: "./dynamic-data.json"
 };
 

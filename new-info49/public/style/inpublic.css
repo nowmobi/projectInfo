@@ -1,6 +1,6 @@
 :root {
-  --color1: #718771;
-  --color2: #8e788e;
+  --color1: #a48ce6;
+  --color2: #5b7319;
   --bg-light: #f8fafc;
   --bg-card: #ffffff;
   --bg-card-hover: #f1f5f9;
@@ -612,10 +612,9 @@ main {
   width: 100%;
 }
 
-.ads > div {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+.ads > div ins.adsbygoogle {
+  display: block;
+  width: 100% !important;
 }
 
 .detail-page-content {
