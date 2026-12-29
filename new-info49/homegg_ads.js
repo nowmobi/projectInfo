@@ -127,7 +127,8 @@ function tryPushAd(adEl) {
         return;
     }
     try {
-        (adsbygoogle = window.adsbygoogle || []).push({});
+        window.adsbygoogle = window.adsbygoogle || [];
+        window.adsbygoogle.push({});
         console.log(`ad slot[${adEl.dataset.adSlot}] push succ`);
     } catch (err) {
         console.warn(`push error:`, err.message);

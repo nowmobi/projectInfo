@@ -612,6 +612,14 @@ main {
   width: 100%;
 }
 
+.ads > div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
 .ads > div ins.adsbygoogle {
   display: block;
   width: 100% !important;

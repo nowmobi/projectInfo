@@ -601,7 +601,9 @@ class HealthNewsApp {
 
   renderFeaturedArticles() {
     const featuredGrid = document.getElementById("featuredGrid");
-    if (!featuredGrid || !this.articles || this.articles.length === 0) {
+    if (!featuredGrid) return;
+
+    if (!this.articles || this.articles.length === 0) {
       featuredGrid.innerHTML = '<div style="text-align: center; color: #999; padding: 20px;">No featured articles</div>';
       return;
     }
